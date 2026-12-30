@@ -46,13 +46,13 @@
     "DL": {
         "Asset": {
             "ComponentAssignmentFile": "{Current_Dir}/CMP_QNT.csv",
-            "ComponentDatabase": "Hazus Earthquake",
+            "ComponentDatabase": "Hazus Earthquake - Buildings",
             "NumberOfStories": "3",
             "OccupancyType": "COM1",
             "PlanArea": "129600"
         },
         "Damage": {
-            "DamageProcess": "Hazus Earthquake"
+            "DamageProcess": "Hazus Earthquake - Buildings"
         },
         "Demands": {
             "Calibration": {
@@ -104,26 +104,6 @@
                 }
             }
         }
-    },
-    "DefaultValues": {
-        "driverFile": "driver",
-        "edpFiles": [
-            "EDP.json"
-        ],
-        "filenameAIM": "AIM.json",
-        "filenameDL": "AIM.json",
-        "filenameEDP": "EDP.json",
-        "filenameEVENT": "EVENT.json",
-        "filenameSAM": "SAM.json",
-        "filenameSIM": "SIM.json",
-        "rvFiles": [
-            "AIM.json",
-            "SAM.json",
-            "EVENT.json",
-            "SIM.json"
-        ],
-        "workflowInput": "scInput.json",
-        "workflowOutput": "EDP.json"
     },
     "EDP": {
     },
